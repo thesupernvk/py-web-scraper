@@ -1,10 +1,10 @@
-# Citi Institute Insights Chatbot
+# Insights Chatbot
 
-A Python-based web scraper that extracts insights from the Citi Institute website, stores them in a vector database, and provides an interactive chatbot interface for querying the data using RAG (Retrieval Augmented Generation).
+A Python-based web scraper that extracts insights from the Institute website, stores them in a vector database, and provides an interactive chatbot interface for querying the data using RAG (Retrieval Augmented Generation).
 
 ## Features
 
-- 🕷️ **Web Scraping**: Automatically scrapes insights from Citi Institute
+- 🕷️ **Web Scraping**: Automatically scrapes insights from Institute
 - 🗄️ **Vector Database**: Stores insights with semantic embeddings using ChromaDB
 - 🤖 **AI Chatbot**: RAG-powered chatbot for intelligent question answering
 - 🎨 **Modern UI**: Beautiful Streamlit interface with data management and chat tabs
