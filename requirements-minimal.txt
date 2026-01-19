@@ -1,0 +1,25 @@
+# Web Scraping
+beautifulsoup4==4.12.3
+requests==2.31.0
+lxml==5.1.0
+
+# Vector Database
+chromadb==0.4.22
+numpy<2.0  # ChromaDB 0.4.22 requires numpy 1.x
+
+# OpenAI and Embeddings
+openai==1.54.0
+httpx<0.28  # Required for OpenAI 1.54.0 compatibility
+
+# API Framework
+fastapi==0.109.0
+uvicorn[standard]==0.27.0
+pydantic==2.12.5
+
+# Utilities
+python-dotenv==1.0.1
+tqdm==4.66.1
+watchdog==4.0.0  # For email folder monitoring
+
+# Development (optional)
+pytest==8.0.0

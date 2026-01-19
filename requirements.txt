@@ -1,0 +1,23 @@
+# Web Scraping
+beautifulsoup4==4.12.3
+requests==2.31.0
+lxml==5.1.0
+
+# Vector Database
+chromadb==0.4.22
+
+# OpenAI and LangChain
+openai==1.54.0
+langchain==0.1.9
+langchain-openai==0.0.5
+langchain-community==0.0.21
+
+# UI
+streamlit==1.31.1
+
+# Utilities
+python-dotenv==1.0.1
+tqdm==4.66.1
+
+# Development
+pytest==8.0.0
